@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeşil Hasat QR Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Section -->
+        <header class="hero-header">
+            <div class="header-bg">
+                <img src="https://placehold.co/400x250/e0e0e0/ffffff?text=Food+Background" alt="Header Background" class="bg-img">
+            </div>
+
+            <div class="lang-selector">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                TR
+            </div>
+
+            <div class="restaurant-card">
+                <div class="logo-container">
+                    <img src="https://placehold.co/60x60/ffffff/000000?text=YH" alt="Yeşil Hasat Logo" class="logo">
+                </div>
+                <div class="restaurant-info">
+                    <h1>Yeşil Hasat</h1>
+                    <div class="address">
+                        <svg class="leaf-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <path d="M17,8C8,10,5.9,16.17,3.82,21.34L5.71,22l1-2.3A4.49,4.49,0,0,0,8,20C19,20,22,3,22,3,21,5,14,5.25,9,6.25S2,11.5,2,13.5a6.22,6.22,0,0,0,1.75,3.79,12.53,12.53,0,0,1,1.67-9.5C7,6.14,7.34,5.81,17,8Z" />
+                        </svg>
+                        <p>Arnavutköy, Satış Meydanı No:8</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Categories -->
+        <nav class="categories">
+            <button class="category-btn active">Bowls</button>
+            <button class="category-btn">Salatalar</button>
+            <button class="category-btn">Ana Yemekler</button>
+            <button class="category-btn">Sıcaklar</button>
+        </nav>
+
+        <!-- Menu Section -->
+        <main class="menu-content">
+            <div class="section-header">
+                <div class="section-title-group">
+                    <img src="https://placehold.co/50x50/green/white?text=B" alt="Bowls" class="section-img">
+                    <div class="section-text">
+                        <h2>Bowls</h2>
+                        <p>3 lezzetli seçenek</p>
+                    </div>
+                </div>
+                <svg class="leaf-decoration" width="28" height="28" viewBox="0 0 24 24" fill="#6F8365" stroke="none">
+                    <path d="M17,8C8,10,5.9,16.17,3.82,21.34L5.71,22l1-2.3A4.49,4.49,0,0,0,8,20C19,20,22,3,22,3,21,5,14,5.25,9,6.25S2,11.5,2,13.5a6.22,6.22,0,0,0,1.75,3.79,12.53,12.53,0,0,1,1.67-9.5C7,6.14,7.34,5.81,17,8Z" />
+                </svg>
+            </div>
+
+            <!-- Product Card -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://placehold.co/100x100/green/white?text=Bowl" alt="Buddha Bowl">
+                </div>
+                <div class="product-details">
+                    <div class="product-header">
+                        <h3>Buddha Bowl</h3>
+                        <span class="price-badge">160₺</span>
+                    </div>
+                    <p class="description">Quinoa, avokado, nohut, tahini</p>
+                    <div class="chef-recommendation">
+                        <svg class="star-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z" />
+                        </svg>
+                        Şef Önerisi
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
